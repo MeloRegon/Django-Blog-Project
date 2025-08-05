@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delete Post</title>
+    <link rel="stylesheet" href="{% static 'posts/styles.css' %}">
+</head>
+<body>
+<div class="container">
+  <h1>Delete Post</h1>
+  <p>Are you sure you want to delete "{{ post.title }}" ?</p>
+
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit">Yes, delete</button>
+    <a href="{% url 'post_detail' pk=post.pk %}">Cancel</a>
+  </form>
+  </div>
+</body>
+</html>

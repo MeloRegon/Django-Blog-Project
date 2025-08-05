@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create New Post</title>
+    <link rel="stylesheet" href="{% static 'posts/styles.css' %}">
+</head>
+<body>
+<div class="container">
+    <h1>Create a new Blog Post</h1>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Add post</button>
+    </form>
+
+    <p><a href="{% url 'post_list'%}"><- Back to all list</a></p>
+</div>
+</body>
+</html>

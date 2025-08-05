@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="{% static 'posts/styles.css' %}">
+
+</head>
+<body>
+<div class="container">
+    <h1>Edit Blog Post</h1>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Update Post</button>
+    </form>
+
+    <a href="{% url 'post_detail' pk=form.instance.pk %}"><- Back to post</a>
+</div>
+</body>
+</html>

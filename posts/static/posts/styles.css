@@ -1,0 +1,126 @@
+/* ===== Base Layout ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    padding: 40px;
+    text-align: center;
+}
+
+/* ===== Container ===== */
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ===== Titles ===== */
+h1, h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* ===== Post List ===== */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul li {
+    background-color: #f1f1f1;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.2s ease;
+}
+
+ul li:hover {
+    background-color: #e6e6e6;
+}
+
+/* ===== Button Styles ===== */
+a, button, input[type="submit"] {
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 14px;
+    border-radius: 5px;
+    border: none;
+    margin: 5px 4px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+/* Link that looks like button */
+a.button-link {
+    background-color: #007bff;
+    color: white !important;
+    display: inline-block;
+}
+
+a.button-link:hover {
+    background-color: #0056b3;
+}
+
+/* Secondary buttons like "Back", "Cancel" */
+a.secondary-button {
+    background-color: #6c757d;
+    color: white !important;
+}
+
+a.secondary-button:hover {
+    background-color: #495057;
+}
+
+/* Delete button */
+a.danger-button {
+    background-color: #dc3545;
+    color: white !important;
+}
+
+a.danger-button:hover {
+    background-color: #b02a37;
+}
+
+/* ===== Form Elements ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+input[type="text"],
+textarea {
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    max-width: 400px;
+}
+
+button,
+input[type="submit"] {
+    background-color: #28a745;
+    color: white;
+    width: auto;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* ===== Small text (date) ===== */
+.small-text {
+    font-size: 14px;
+    color: #666;
+    margin-top: 8px;
+}

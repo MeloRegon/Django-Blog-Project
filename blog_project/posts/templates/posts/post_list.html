@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+{% load static %}
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Posts</title>
+    <link rel="stylesheet" href="{% static 'posts/styles.css' %}">
+</head>
+<body>
+<div class="container">
+    <h1>All Posts</h1>
+    <ul>
+
+        {% for post in posts %}
+         <li>
+
+             <a href="{% url 'post_detail' post.id%}">
+                 {{post.title}}
+             </a>
+         </li>
+        {% endfor %}
+    </ul>
+    <a href="{% url 'create_post'%}">Create new post</a>
+</div>
+</body>
+</html>
